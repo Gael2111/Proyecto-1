@@ -1,0 +1,30 @@
+Inicializa un repositorio de Git
+git init 
+
+Borrar consola 
+cls
+
+Conectar con el repositorio
+git remote add origin "url"
+git remote add origin https://github.com/Gael2111/Proyecto-1
+
+Revisar estado 
+git status
+
+Seleccionar archivos pa subir
+git add "archivo"
+git add main.cpp
+
+Subir todo
+git add .
+
+Subir lo seleccionado
+git commit -m "Mensaje"
+git commit -m "Primer Commit"
+
+Subir a GitHub
+git push
+
+Primero registrar datos de GitHub
+Conectar rama local con rama remota
+git push --set-upstream origin master
