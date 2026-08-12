@@ -28,3 +28,12 @@ git push
 Primero registrar datos de GitHub
 Conectar rama local con rama remota
 git push --set-upstream origin master
+
+CLonar por primera vez un proeyecto
+git clone "url"
+
+Ver cambios
+git fetch
+
+Descargar cambios 
+git pull
